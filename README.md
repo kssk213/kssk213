@@ -1,16 +1,11 @@
-## Hi there 👋
+## こんにちは 👋
 
-<!--
-**kssk213/kssk213** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+まずは、以下のような内容から始めてみてはいかがでしょうか：
+- 🔭 現在、Scratchに取り組んでいます
+- 🌱 現在、Unityを学んでいます
+- 👯 共同作業を希望しているもの：
+- 🤔 助けを求めていること：
+- 💬 質問があれば：
+- 📫 連絡方法：https://scratch.mit.edu/users/kssk213/#comments
+- 😄 代名詞：けーえす
+- ⚡ 豆知識：Windows: CRLFLinux/macOS: LF Gitで謎の差分が出る原因のかなりの割合がこれです。「1文字違うだけじゃん」と思うでしょうが、人類は改行1個でCIを落とします。美しいですね。
